@@ -3,6 +3,7 @@
 addr="192.168.1.145"
 
 docker run -it \
+	--env DEBUG_SYSLOG=Y \
 	--env FLASK_DEBUG=1 \
 	-v /opt/promyq:/opt/data \
 	-v /opt/github/promyq/htdocs:/opt/htdocs \
